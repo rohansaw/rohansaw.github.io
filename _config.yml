@@ -1,0 +1,29 @@
+title: Rohan Sawahn
+description: Software Engineer & Research Scientist in AI/ML for Good
+url: "https://rohansaw.github.io"
+baseurl: ""
+
+# Social links
+email: rohan.sawahn@posteo.de
+github_username: rohansaw
+google_scholar: QSGkrRwAAAAJ
+linked_in_username: rohan-sawahn
+
+# Build settings
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+
+# Navigation
+navigation:
+  - title: Home
+    url: /
+  - title: Research
+    url: /research
+  - title: Publications
+    url: /publications
+  - title: Projects
+    url: /projects
+  - title: CV
+    url: /cv

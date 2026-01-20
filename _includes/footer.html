@@ -1,0 +1,20 @@
+<footer class="site-footer">
+    <div class="container">
+        <div class="social-links">
+            {% if site.email %}
+                <a href="mailto:{{ site.email }}">Email</a>
+            {% endif %}
+            {% if site.github_username %}
+                <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+            {% endif %}
+            {% if site.google_scholar %}
+                <a href="https://scholar.google.com/citations?user={{ site.google_scholar }}">Google Scholar</a>
+            {% endif %}
+            {% if site.linked_in_username %}
+                <a href="https://www.linkedin.com/in/{{ site.linked_in_username }}">LinkedIn</a>
+            {% endif %}
+        </div>
+        <p>© {{ 'now' | date: "%Y" }} {{ site.title }}</p>
+        <p class="site-disclaimer">Built with <a href="https://jekyllrb.com/">Jekyll</a> using the <a href="https://github.com/jekyll/minima">Minima</a> theme</p>
+    </div>
+</footer>

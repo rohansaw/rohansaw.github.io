@@ -1,0 +1,27 @@
+title: Dr. Jane Smith
+description: Research Scientist in Machine Learning & Climate Science
+url: "https://yourusername.github.io"
+baseurl: ""
+
+# Social links
+email: jane.smith@university.edu
+github_username: yourusername
+twitter_username: yourhandle
+google_scholar: your-scholar-id
+
+# Build settings
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+
+# Navigation
+navigation:
+  - title: Home
+    url: /
+  - title: Research
+    url: /research
+  - title: Publications
+    url: /publications
+  - title: CV
+    url: /cv
